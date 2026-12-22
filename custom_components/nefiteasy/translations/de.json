@@ -1,0 +1,32 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Das Gerät ist bereits eingerichtet"
+        },
+        "error": {
+            "cannot_connect": "Verbindung fehlgeschlagen",
+            "cannot_communicate": "Kommunikation fehlgeschlagen",
+            "invalid_auth": "Ungültige Zugangsdaten",
+            "unknown": "Unerwarteter Fehler",
+            "invalid_credentials": "Seriennummer und Zugriffsschlüssel passen nicht zusammen",
+            "invalid_password": "Ungültiges Passwort"
+        },
+        "step": {
+            "options": {
+                "data": {
+                    "max_temp": "Höchsttemperatur",
+                    "min_temp": "Mindesttemperatur",
+                    "temp_step": "Temperaturschritt"
+                }
+            },
+            "user": {
+                "data": {
+                    "accesskey": "Zugriffsschlüssel",
+                    "password": "Passwort",
+                    "serial": "Seriennummer"
+                }
+            }
+        }
+    },
+    "title": "Bosch-Thermostat Nefit Easy"
+}
